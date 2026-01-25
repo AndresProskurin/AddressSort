@@ -19,9 +19,9 @@ public:
     
 
     std::string getAddress() {
-        {
+        
             return city + ", " + street + ", " + std::to_string(houseNumber) + ", " + std::to_string(flatNumber);
-        }
+        
     }
 
     std::string getCity() {
